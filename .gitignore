@@ -1,0 +1,11 @@
+# System and editor files
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+
+# Local tools
+node_modules/
+__pycache__/
+shots/
